@@ -59,4 +59,5 @@ Sign-in option Demo 2
 Google Knowledge API Tutorial and Resources
 
 W3School on Styling, Layout, and Displaying
+
 Mozilla Developer Resource for Web Speech API demo
