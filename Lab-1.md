@@ -18,7 +18,8 @@ For authentication, we use Google authentication because it does not have a lot 
 The 2 APIs that we will be using today is Speech-To-Text API, and also the Google Knowledge Graph API, one of the provided services in the recommended API list.
 
 A list of results (approximately 10 items) will be displayed for user to choose. After he/she clicks on a particular item, more detailed information regarding that item will be displayed in the box below the search bar.
-
+# Demo Video:
+https://drive.google.com/file/d/1kl_XRt_nlNaZZqqwX7l4IYQT_EG0FuvO/view?usp=sharing
 # Screenshots:
 Default style for search engine
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture.PNG)
