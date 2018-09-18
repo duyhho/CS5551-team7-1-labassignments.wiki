@@ -3,6 +3,7 @@
 ### Name: Duy Hoang Ho Class ID: 16
 
 ### Partner Name: Rishita Chowdary Bobba Class ID: 4
+### NOTE: IN ORDER FOR THIS PROJECT TO WORK WELL, YOU NEED TO DEPLOY IT TO A LOCAL SERVER SUCH AS LOCALHOST:8080. DO NOT RUN IT BY OPENING HTML FILE. THE BROWSER WILL NOT GRANT YOU THE PERMISSION TO THE MICROPHONE TO TEST THE WEB SPEECH API!
 
 # Objective:
 The purpose of this application is to create a mashup web page application for search engine using both typed text and speech-to-text searches. Its content is powered by Google Database. 
@@ -44,7 +45,9 @@ Sign-in option Demo 1
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture11.PNG)
 Sign-in option Demo 2
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture12.PNG)
+]
 # Code Documentation: Code is documented within each and every file, including home.js, newhome.html, and speechReg.js
+### NOTE: IN ORDER FOR THIS PROJECT TO WORK WELL, YOU NEED TO DEPLOY IT TO A LOCAL SERVER SUCH AS LOCALHOST:8080. DO NOT RUN IT BY OPENING HTML FILE. THE BROWSER WILL NOT GRANT YOU THE PERMISSION TO THE MICROPHONE TO TEST THE WEB SPEECH API!
 # UML DIAGRAM
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Library%20Management%20System%20Class%201.png)
 # References:
