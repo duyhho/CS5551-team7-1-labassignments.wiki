@@ -1,10 +1,3 @@
-Team Details:
-Name: Duy Hoang Ho Class ID: 16
-Partner Name: Rishita Chowdary Bobba Class ID: 4
-Welcome to SwiftSearch Engine
-Objective: 
-The Objective of this
- 
 ### Team Details:
 
 ### Name: Duy Hoang Ho Class ID: 16
