@@ -52,7 +52,7 @@ Sign-in option Demo 1
 Sign-in option Demo 2
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture12.PNG)
 # Code Documentation: Code is documented within each and every file, including home.js, newhome.html, and speechReg.js
-#UML DIAGRAM
+# UML DIAGRAM
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Library%20Management%20System%20Class%201.png)
 # References:
 
