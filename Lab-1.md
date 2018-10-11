@@ -22,36 +22,36 @@ A list of results (approximately 10 items) will be displayed for user to choose.
 https://drive.google.com/file/d/1kl_XRt_nlNaZZqqwX7l4IYQT_EG0FuvO/view?usp=sharing
 # Screenshots:
 Default style for search engine
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture.PNG)
 Home Page description code
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture1.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture1.PNG)
 localStorage information accessing
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture2.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture2.PNG)
 How to handle function in KGSearchWidget
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture3.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture3.PNG)
 Search Bar
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture4.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture4.PNG)
 Function to change content in result box
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture5.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture5.PNG)
 WebSpeech API function
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture6.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture6.PNG)
 Home Page Demo
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture7.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture7.PNG)
 Main Page Demo
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture8.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture8.PNG)
 Search result Demo
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture9.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture9.PNG)
 Search result Demo 2
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture10.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture10.PNG)
 Sign-in option Demo 1
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture11.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture11.PNG)
 Sign-in option Demo 2
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Capture12.PNG)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture12.PNG)
 ]
 # Code Documentation: Code is documented within each and every file, including home.js, newhome.html, and speechReg.js
 ### NOTE: IN ORDER FOR THIS PROJECT TO WORK WELL, YOU NEED TO DEPLOY IT TO A LOCAL SERVER SUCH AS LOCALHOST:8080. DO NOT RUN IT BY OPENING HTML FILE. THE BROWSER WILL NOT GRANT YOU THE PERMISSION TO THE MICROPHONE TO TEST THE WEB SPEECH API!
 # UML DIAGRAM
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Documentation/Library%20Management%20System%20Class%201.png)
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Library%20Management%20System%20Class%201.png)
 # References:
 
 Google Knowledge API Tutorial and Resources
