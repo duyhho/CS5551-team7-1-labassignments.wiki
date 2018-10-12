@@ -24,40 +24,76 @@ A list of results (approximately 10 categories) will be displayed for user to in
 [![Video Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Preview.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Lab2-Part1.mp4)
 # Screenshots:
 Important Variables to set up Cloud Vision, including API_KEY, image_name, max number of results, permission request, ...
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture.PNG)
+
 Home Page main flow: open camera or photo gallery
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture1.PNG)
+
 startGalleryChooser() and startCamera() are two most important functions for retrieving original sources of media
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture2.PNG)
+
 When a photo is selected or taken, this callback function will take place and determine which sources fired up the media.
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture3.PNG)
+
 Permission Request Callback Function. If permission is granted, proceed
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture4.PNG)
+
 uploadImage calls CloudVision on the image
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture5.PNG)
+
 Longest Function in the Application which prepares a proper object to push to Cloud vision API, such as API request, detection parameters, and API key.
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture6.PNG)
+
 Parameters to be passed to the setFeatures of the Image Request. Totally customizable to a specific method.
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture7.PNG)
+
 Label Detection Task: this function carries the calling and retrieving results from Cloud Vision
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture8.PNG)
-This function is a wrapper function that calls LabelDetectionTask in the background (asynchronously) and catches any potential errors.
+
+This function is a wrapper function that calls LabelDetectionTask in the background (asynchronously) and catches any 
+potential errors.
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture9.PNG)
+
 This method is contained within LabelDetectionTask that reads the results returned by Cloud Vision API and converts to readable format.
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture10.PNG)
+
 Sign-in Mechanism using FireBase
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture11.PNG)
+
 Sign-in Initialization
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture12.PNG)
+
 Sign-in Mechanism with sign-up monitoring and registration
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture13.PNG)
+
 Required Imports from Gradle, including Play Service, Firebase, and Google Cloud Vision API
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture14.PNG)
+
 Application Demo
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture15.PNG)
+
 Authentication Dashboard with registered user list
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture16.PNG)
+
 Firebase Real-time Database Storage which stores user id and registered email
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture17.PNG)
 
 # Code Documentation: 
