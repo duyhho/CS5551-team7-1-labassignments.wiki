@@ -4,7 +4,9 @@
 
 ### Partner Name: Rishita Chowdary Bobba Class ID: 4
 
-## PART 1 REPORT
+
+***
+# PART 1 REPORT
 
 ## NOTE: IN ORDER FOR THIS PROJECT TO WORK WELL, YOU NEED TO DEPLOY IT TO A REAL ANDROID DEVICE! I HAVE TESTED IT ON AN EMULATOR AND LUCKILY IT WORKS WITH A VIRTUAL CAMERA (BY SHOWING A DUMMY BACKGROUND). HOWEVER, FOR A MORE REALISTIC ANALYSIS OF IMAGE, IT IS RECOMMENDED TO DEPLOY ON AN ANDROID DEVICE.
 ----------------------------------------------------------------------------------------
@@ -117,3 +119,6 @@ https://developer.android.com/guide/topics/ui/declaring-layout
 Firebase Tutorial and Resources 
 https://firebase.google.com/docs/android/setup
 
+
+***
+# PART 2 REPORT:
