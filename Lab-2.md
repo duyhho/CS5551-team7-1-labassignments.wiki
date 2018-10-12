@@ -23,41 +23,59 @@ A list of results (approximately 10 categories) will be displayed for user to in
 # Part 1 - Video Demo:
 [![Video Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Preview.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Lab2-Part1.mp4)
 # Screenshots:
-Default style for search engine
+Important Variables to set up Cloud Vision, including API_KEY, image_name, max number of results, permission request, ...
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture.PNG)
-Home Page description code
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture1.PNG)
-localStorage information accessing
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture2.PNG)
-How to handle function in KGSearchWidget
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture3.PNG)
-Search Bar
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture4.PNG)
-Function to change content in result box
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture5.PNG)
-WebSpeech API function
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture6.PNG)
-Home Page Demo
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture7.PNG)
-Main Page Demo
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture8.PNG)
-Search result Demo
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture9.PNG)
-Search result Demo 2
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture10.PNG)
-Sign-in option Demo 1
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture11.PNG)
-Sign-in option Demo 2
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Capture12.PNG)
-]
-# Code Documentation: Code is documented within each and every file, including home.js, newhome.html, and speechReg.js
-### NOTE: IN ORDER FOR THIS PROJECT TO WORK WELL, YOU NEED TO DEPLOY IT TO A LOCAL SERVER SUCH AS LOCALHOST:8080. DO NOT RUN IT BY OPENING HTML FILE. THE BROWSER WILL NOT GRANT YOU THE PERMISSION TO THE MICROPHONE TO TEST THE WEB SPEECH API!
-# UML DIAGRAM
-![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%201/Documentation/Library%20Management%20System%20Class%201.png)
+Home Page main flow: open camera or photo gallery
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture1.PNG)
+startGalleryChooser() and startCamera() are two most important functions for retrieving original sources of media
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture2.PNG)
+When a photo is selected or taken, this callback function will take place and determine which sources fired up the media.
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture3.PNG)
+Permission Request Callback Function. If permission is granted, proceed
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture4.PNG)
+uploadImage calls CloudVision on the image
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture5.PNG)
+Longest Function in the Application which prepares a proper object to push to Cloud vision API, such as API request, detection parameters, and API key.
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture6.PNG)
+Parameters to be passed to the setFeatures of the Image Request. Totally customizable to a specific method.
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture7.PNG)
+Label Detection Task: this function carries the calling and retrieving results from Cloud Vision
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture8.PNG)
+This function is a wrapper function that calls LabelDetectionTask in the background (asynchronously) and catches any potential errors.
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture9.PNG)
+This method is contained within LabelDetectionTask that reads the results returned by Cloud Vision API and converts to readable format.
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture10.PNG)
+Sign-in Mechanism using FireBase
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture11.PNG)
+Sign-in Initialization
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture12.PNG)
+Sign-in Mechanism with sign-up monitoring and registration
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture13.PNG)
+Required Imports from Gradle, including Play Service, Firebase, and Google Cloud Vision API
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture14.PNG)
+Application Demo
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture15.PNG)
+Authentication Dashboard with registered user list
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture16.PNG)
+Firebase Real-time Database Storage which stores user id and registered email
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture17.PNG)
+
+# Code Documentation: Code is documented within each and every file, including HomeActivity.java, MainActivity.java, and other auxiliary utility functions as well. There have been modifications to the xml files to make UI a little more accessible and attractive.
+
+The main flow of the project is MainActivity -> HomeActivity. In MainActivity, there will be a Firebase Authentication Instance will be checking and monitoring the users state continuously to see whether user has yet signed in or not. If not, it will stay in the activity until the user signs in (by looking at the state). Authentication will happen as soon as the user enters Sign In with the input from 2 textboxes "Username" and "Password" which will call the SignInwithEmailandPassword() and then verify against the FireBase Authentication instance to check whether the user email and password matches the current list of users or not. If yes, the user will be immediately to the HomeActivity.java right away for image analysis. 
+
+On the other hand, if the user does not have an account, the user will need to click the Registration Button which calls the createUserWithEmailandPassword() and consequently fires up the FirebaseAuthentication to check whether that user email already exists in the database. If not, the Firebase Authentication Instance will save the user email and password to the authentication storage, while the Firebase Real-time Database will be instructed to store the user id (through the .getCurrentUser().getUid()) along with their corresponding email. The relative stored path will be DB Root/Users/UserID/email. This creates flexibility for long term improvement if there is a need to expand the number of columns to be stored within one user, such as name, age, storage of images.
+
+For the Google Image Analysis, The main component to activate the API is the API_KEY and the required imports of modules from Gradle. The code was originally created by Google Inc as a demonstration of Cloud Vision API on Android. The complexity of this API is higher than a regular REST API because it involves hardware components such as Camera, Photo Albums, and Image Compression and Analysis, therefore increasing the overall complexity and the dependencies of the project.
+
 # References:
 
-Google Knowledge API Tutorial and Resources
+Google Cloud Vision API Tutorial and Resources
+https://cloud.google.com/vision/
 
-W3School on Styling, Layout, and Displaying
+Android Studio Layout Modification
+https://developer.android.com/guide/topics/ui/declaring-layout
 
-Mozilla Developer Resource for Web Speech API demo
+Firebase Tutorial and Resources 
+https://firebase.google.com/docs/android/setup
+
