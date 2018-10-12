@@ -60,7 +60,9 @@ Authentication Dashboard with registered user list
 Firebase Real-time Database Storage which stores user id and registered email
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Capture17.PNG)
 
-# Code Documentation: Code is documented within each and every file, including HomeActivity.java, MainActivity.java, and other auxiliary utility functions as well. There have been modifications to the xml files to make UI a little more accessible and attractive.
+# Code Documentation: 
+
+Code is documented within each and every file, including HomeActivity.java, MainActivity.java, and other auxiliary utility functions as well. There have been modifications to the xml files to make UI a little more accessible and attractive.
 
 The main flow of the project is MainActivity -> HomeActivity. In MainActivity, there will be a Firebase Authentication Instance will be checking and monitoring the users state continuously to see whether user has yet signed in or not. If not, it will stay in the activity until the user signs in (by looking at the state). Authentication will happen as soon as the user enters Sign In with the input from 2 textboxes "Username" and "Password" which will call the SignInwithEmailandPassword() and then verify against the FireBase Authentication instance to check whether the user email and password matches the current list of users or not. If yes, the user will be immediately to the HomeActivity.java right away for image analysis. 
 
