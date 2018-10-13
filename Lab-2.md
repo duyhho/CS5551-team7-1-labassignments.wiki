@@ -133,19 +133,26 @@ For capturing the image we used cordova-plugin-camera. Takes a photo using the c
 
 For Image Analysis, we use watson visual recognition. This analyze images for scenes, objects, faces, and other content. To extract the data about the image NUTRIONIST API is being integrated with the application.
 
+
+
 # Screenshots : 
+
 
 
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM%20(1).jpeg?raw=true)
 
 
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM.jpeg?raw=true)
+
 
 
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM%20(2).jpeg?raw=true)
 
 
+
 # Testcases : 
+
 
 
 
@@ -153,11 +160,14 @@ For Image Analysis, we use watson visual recognition. This analyze images for sc
 
 
 
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%205.35.38%20PM%20(1).jpeg?raw=true)
 
 
 
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%207.58.54%20PM.jpeg?raw=true)
+
 
 # References 
 
