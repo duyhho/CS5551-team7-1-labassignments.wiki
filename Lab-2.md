@@ -135,17 +135,27 @@ For Image Analysis, we use watson visual recognition. This analyze images for sc
 
 # Screenshots : 
 
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM%20(1).jpeg?raw=true)
+
 
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM.jpeg?raw=true)
 
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM%20(2).jpeg?raw=true)
+
 
 # Testcases : 
 
+
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%205.35.18%20PM.jpeg?raw=true)
 
+
+
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%205.35.38%20PM%20(1).jpeg?raw=true)
+
+
 
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%207.58.54%20PM.jpeg?raw=true)
 
