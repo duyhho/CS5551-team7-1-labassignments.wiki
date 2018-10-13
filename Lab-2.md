@@ -122,3 +122,35 @@ https://firebase.google.com/docs/android/setup
 
 ***
 # PART 2 REPORT:
+
+# OBJECTIVE : 
+The purpose of this ionic application is to capture an image and display the details about the image. We used watson visual recognition API for capturing the image and later used the NUTRITIONIX API to retrieve the details about the image.
+
+# Approach : 
+In this part of the Lab 2 Assignment, we created a mashup application using 2 different API's and also used one Cordova plugin which camera. 
+
+For capturing the image we used cordova-plugin-camera. Takes a photo using the camera, or retrieves a photo from the device's image gallery. The image is passed to the success callback as a Base64-encoded String, or as the URI for the image file.
+
+For Image Analysis, we use watson visual recognition. This analyze images for scenes, objects, faces, and other content. To extract the data about the image NUTRIONIST API is being integrated with the application.
+
+# Screenshots : 
+
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM%20(1).jpeg?raw=true)
+
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM.jpeg?raw=true)
+
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%209.38.08%20PM%20(2).jpeg?raw=true)
+
+# Testcases : 
+
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%205.35.18%20PM.jpeg?raw=true)
+
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%205.35.38%20PM%20(1).jpeg?raw=true)
+
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%207.58.54%20PM.jpeg?raw=true)
+
+# References 
+
+1. Github
+2. IBM Watson
+3. Google
