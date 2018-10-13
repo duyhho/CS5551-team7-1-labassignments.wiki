@@ -168,6 +168,10 @@ For Image Analysis, we use watson visual recognition. This analyze images for sc
 
 ![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/WhatsApp%20Image%202018-10-12%20at%207.58.54%20PM.jpeg?raw=true)
 
+# Youtube link
+
+https://youtu.be/e4Tbo9odepA
+
 
 # References 
 
