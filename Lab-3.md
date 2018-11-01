@@ -38,7 +38,9 @@ For the trip history, the insertion and retrieval are executed via the server an
 The information that we acquire from users include: name of trip, name of customer, origin (preset), destination (preset), cost (preset). The last three are stored using local storage and displayed for confirmation and transparency purposes.
 
 # Part 1 - Video Demo:
-[![Video Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Preview.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Lab2-Part1.mp4)
+[![Source Code Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Preview.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Lab%203%20Source%20Code.mp4)
+
+[![Deployment Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Capture26.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Lab%203%20Deployment%20Demo.mp4)
 # Screenshots:
 Source Code Annotation:
 
@@ -192,6 +194,12 @@ The main flow of the project is index.html -> home.html. In index.html, the user
 The source script that determines behavior and layout of the PayPal button and payment method is provided from the PayPal developer website with instructions on customization as well. We tweaked it in a way that it does not appear gold as original anymore. Moreover, we also tweaked it to display all the acceptable funding sources such as VISA, MASTERCARD, … using funding: {allowed: [paypal.FUNDING.CREDIT] }. The API is directed at “ 'https://api.sandbox.paypal.com”
 
 Heroku Cloud Deployment is essentially straightforward as long as we are able to identify all the necessary packages for this project. The most important ones is ExpressJS and MongoDB and the next one is body-parser which is responsible for extracting the URLs into vital components for dynamic routing. Also, Heroku Deployment is managed using Git version control system. Therefore, it is relatively easy to manage versions and releases should there be any minor or major changes to the system. We would just need to keep in mind any potential addition/removal of the necessary packages to avoid build errors and at the same time reduce build and load time.
+
+# ZenHub:
+
+![](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Capture36.PNG)
+
+
 
 # References:
 
