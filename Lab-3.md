@@ -38,7 +38,7 @@ For the trip history, the insertion and retrieval are executed via the server an
 The information that we acquire from users include: name of trip, name of customer, origin (preset), destination (preset), cost (preset). The last three are stored using local storage and displayed for confirmation and transparency purposes.
 
 # Part 1 - Video Demo:
-[![Source Code Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%202/Documentation/Preview.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Lab%203%20Source%20Code.mp4)
+[![Source Code Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Capture5.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Lab%203%20Source%20Code.mp4)
 
 [![Deployment Demo](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Capture26.PNG)](https://github.com/benamreview/CS5551-team7-1-labassignments/blob/master/Lab%203/Documentation/Lab%203%20Deployment%20Demo.mp4)
 # Screenshots:
